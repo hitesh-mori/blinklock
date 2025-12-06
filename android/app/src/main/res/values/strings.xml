@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">BlinkLock uses this service to detect screen touches for "No Touch" rules.</string>
+</resources>
